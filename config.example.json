@@ -1,0 +1,16 @@
+{
+  "enabled": false,
+  "dry_run": true,
+  "relays": [0],
+  "on_soc": 83,
+  "on_surplus_w": 750,
+  "direct_enabled": true,
+  "direct_soc": 50,
+  "direct_surplus_w": 2500,
+  "on_delay_s": 90,
+  "off_soc": 78,
+  "off_grid_w": 1500,
+  "direct_off_battery_w": 500,
+  "off_delay_s": 50,
+  "min_off_s": 120
+}

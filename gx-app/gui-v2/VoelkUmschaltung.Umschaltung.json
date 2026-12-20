@@ -1,0 +1,18 @@
+{
+    "name": "VoelkUmschaltung.Umschaltung",
+    "plugintitle": "Umschaltung",
+    "version": "1.0",
+    "minRequiredVersion": "v1.4.1",
+    "maxRequiredVersion": "",
+    "requiredGuiPluginsVersion": "1.0",
+    "translations": [
+        "qrc:/VoelkUmschaltung.Umschaltung/VoelkUmschaltung.Umschaltung_en.qm"
+    ],
+    "integrations": [
+        {
+            "type": 1,
+            "url": "qrc:/VoelkUmschaltung.Umschaltung/UmschaltungMain.qml"
+        }
+    ],
+    "resource": "cXJlcwAAAAMAAAS/AAAAGAAABAsAAAABAAAAITy4ZBjK75yVzSEcv2Chvd2nAAAABWVuX1VTiAAAAAIBAQAAA8oAABXNeNrNWN1u2kgUvg5PcYRUqSslrCFxuqEXq0R0o5WSLg1tVmq1F4N9gBFmbM0PFCreZC/7DL3KHS/WM4amxnbAagzJFTDz+fx/5xzDR1EoNbzT7wz3hhW+/HnLPS1DUbs0vB2YPheqUll+abM+wpfKAfebIMNQVyoHmusAm1D9MFLegAXaiH6Vjpf4FtPsb40j+AL2EaWZNsoevAaFcsw9fD+N7NPjEIOhSYh4DRHTA7r5vRM/9B4/6yrM7yVbIVdc6VuOE2vR6rgt+YjJqb25Yl0M4qsDTQ8ntdfGLOA+/Jk6MgiksIUSWhyF0uB3jTqKTTtK2AbB4qvpaRDcG+halRRYs1YGWM2dCdfeIKk6GR1gQ83H9rEDfxWe2pZgrGF/xOWNYN0A/fgykthDKdG/5Yp3bT7SzlrURHKN556HSl3hGIMmLG1OHNU+kCmFPHprJLRlSDFmpgcvb+iTq2VMYGk5it8e72VLTm+M2IuTN8zn4YXROhSXMjTRmrsr/3qLOwk+U9DxBos7PXu8g1bwNL4KI81DcR361uhPRBmfq4guf2qvVw8hrtMmODA/zIM0fkLqD0DqYISfBDZgDv/tOsKbmFl9Qz1mVTNN6FDzGQEzCnyi4rkIqOkUL4B05UZcXISf17SdD4cGRlz4qEihgpcvSijUf0Qn9OKrHplP0XdijaH95jx5+dqMt2+PFv93UZIjRqlEAEpx3sgoMGpbITdcB/5NVJ6bqWPXWUPYnynEq3UZr7Iy6jVnXUrdcXJAKVX1HF2NtKRGLGn3dHmg6340avFVzwJqs02aUhKH+ojy+pdE3idWldBvSaan9zpbchh671kTdkLWpZfPmbCJCOyKtKsgFCPuY9iSBqUkNXIkHaclHedIOkmDTnJAbhrk7pHBG1OcGHpACaaFknmDMnpxq8hKcexAB4c0F1Ako5wO32ke7DQDO8uDnWVzD9dcGJ0E1RvZ5Oeg/sgmNos63k9mN64y50TT+1VmZuTizhuCXZF9m2beR0Gfb1HPmM0+MU+Vv9sMFt+8QZm7Ta+33ivdH63y7OzJaRTaLdEGtIsz04fFHXXLUly+lNzfxqLt28rOd5FfaJzPtycmxh69ABzCBIVYvgbYukahA2Z5NOHSp1moyxqClO0LpjXK6T4W2EIl8aSb58YcJTpcqXOr1ys0uOpuzqihwzQRis23kzxpJ242qTkw94mm5TOogevlHhoRSTHOP5F0BInKeHw9kAoqiW3VMEQucMPfIgUzUmwxeWjlSNHbycJOd8zdeWVe+Q7lEwSAABwIKSqHAFYAbwBlAGwAawBVAG0AcwBjAGgAYQBsAHQAdQBuAGcALgBVAG0AcwBjAGgAYQBsAHQAdQBuAGcAIg0KQF0AVgBvAGUAbABrAFUAbQBzAGMAaABhAGwAdAB1AG4AZwAuAFUAbQBzAGMAaABhAGwAdAB1AG4AZwBfAGUAbgAuAHEAbQATAdenvABVAG0AcwBjAGgAYQBsAHQAdQBuAGcATQBhAGkAbgAuAHEAbQBsAAAAAAACAAAAAQAAAAEAAAAAAAAAAAAAAAAAAgAAAAIAAAACAAAAAAAAAAAAAACIAAEAAAABAAAAJQAAAaKTiBimAAAAPgAAAAAAAQAAAAAAAAGik4gYpg=="
+}
